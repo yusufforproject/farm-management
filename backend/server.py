@@ -145,6 +145,10 @@ async def get_current_user(authorization: str = Depends(lambda: None)):
 
 # ============ Routes ============
 
+@api_router.get("/")
+async def root():
+    return {"message": "Poultry Management API"}
+
 @api_router.post("/auth/register")
 async def register(user_data: UserLogin):
     existing = await db.users.find_one({"username": user_data.username})
