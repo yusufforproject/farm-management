@@ -1,0 +1,512 @@
+{
+  "total_tests": 30,
+  "passed_tests": 30,
+  "failed_tests": 0,
+  "success_rate": "100.0%",
+  "test_results": [
+    {
+      "test": "API Connectivity",
+      "success": true,
+      "message": "Status: 200",
+      "response_data": null
+    },
+    {
+      "test": "Register User",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "message": "User registered successfully"
+      }
+    },
+    {
+      "test": "Login User",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMWEyZDNjNzYtMzI5ZS00NjYwLWEzNjctZWZlOTJmZDAyOWM5IiwidXNlcm5hbWUiOiJ0ZXN0dXNlcl8wODM1MjUifQ.C5CtekLAe-p30dTje5WRgPSpeCgz7CPjJNec11rlMxI",
+        "user": {
+          "id": "1a2d3c76-329e-4660-a367-efe92fd029c9",
+          "username": "testuser_083525"
+        }
+      }
+    },
+    {
+      "test": "Create Biaya Item",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "id": "2c44b683-228f-4d36-9986-f2c7ba126c85",
+        "category": "biaya",
+        "item_name": "DOC Test",
+        "harga_kontrak": 5000.0,
+        "unit": "Ekor",
+        "created_at": "2025-11-29T08:35:26.394944+00:00"
+      }
+    },
+    {
+      "test": "Create Pendapatan Item",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "id": "1eeb40b4-7118-4c56-a097-0ec6f9e9da26",
+        "category": "pendapatan",
+        "item_name": "1.1 - 1.19",
+        "harga_kontrak": 20000.0,
+        "unit": "Kg",
+        "created_at": "2025-11-29T08:35:26.482082+00:00"
+      }
+    },
+    {
+      "test": "Get All Kontrak Items",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": [
+        {
+          "id": "2c44b683-228f-4d36-9986-f2c7ba126c85",
+          "category": "biaya",
+          "item_name": "DOC Test",
+          "harga_kontrak": 5000.0,
+          "unit": "Ekor",
+          "created_at": "2025-11-29T08:35:26.394944+00:00"
+        },
+        {
+          "id": "1eeb40b4-7118-4c56-a097-0ec6f9e9da26",
+          "category": "pendapatan",
+          "item_name": "1.1 - 1.19",
+          "harga_kontrak": 20000.0,
+          "unit": "Kg",
+          "created_at": "2025-11-29T08:35:26.482082+00:00"
+        }
+      ]
+    },
+    {
+      "test": "Get Biaya Items",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": [
+        {
+          "id": "2c44b683-228f-4d36-9986-f2c7ba126c85",
+          "category": "biaya",
+          "item_name": "DOC Test",
+          "harga_kontrak": 5000.0,
+          "unit": "Ekor",
+          "created_at": "2025-11-29T08:35:26.394944+00:00"
+        }
+      ]
+    },
+    {
+      "test": "Get Pendapatan Items",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": [
+        {
+          "id": "1eeb40b4-7118-4c56-a097-0ec6f9e9da26",
+          "category": "pendapatan",
+          "item_name": "1.1 - 1.19",
+          "harga_kontrak": 20000.0,
+          "unit": "Kg",
+          "created_at": "2025-11-29T08:35:26.482082+00:00"
+        }
+      ]
+    },
+    {
+      "test": "Create Periode",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+        "nama_periode": "Test Periode 083526",
+        "tanggal_mulai": "2025-01-01",
+        "tanggal_selesai": "2025-03-31",
+        "status": "aktif",
+        "created_at": "2025-11-29T08:35:26.703929+00:00"
+      }
+    },
+    {
+      "test": "Get All Periode",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": [
+        {
+          "id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+          "nama_periode": "Test Periode 083526",
+          "tanggal_mulai": "2025-01-01",
+          "tanggal_selesai": "2025-03-31",
+          "status": "aktif",
+          "created_at": "2025-11-29T08:35:26.703929+00:00"
+        },
+        {
+          "id": "7e6c75bd-c47d-48df-9e26-9402901e715b",
+          "nama_periode": "Test Periode Jan 2025",
+          "tanggal_mulai": "2025-01-01",
+          "tanggal_selesai": "2025-03-31",
+          "status": "selesai",
+          "created_at": "2025-11-29T08:33:34.153644+00:00"
+        }
+      ]
+    },
+    {
+      "test": "Get Active Periode",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+        "nama_periode": "Test Periode 083526",
+        "tanggal_mulai": "2025-01-01",
+        "tanggal_selesai": "2025-03-31",
+        "status": "aktif",
+        "created_at": "2025-11-29T08:35:26.703929+00:00"
+      }
+    },
+    {
+      "test": "Create Data Truk 1",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "id": "7a6cab5c-f773-44e6-801a-e8fc9a273b44",
+        "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+        "tonase": 1200.5,
+        "ekor": 1000,
+        "average": 1.2005,
+        "created_at": "2025-11-29T08:35:26.865746+00:00"
+      }
+    },
+    {
+      "test": "Average Calculation 1",
+      "success": true,
+      "message": "Expected: 1.2005, Got: 1.2005",
+      "response_data": null
+    },
+    {
+      "test": "Create Data Truk 2",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "id": "46731610-6354-4a22-bf9c-0f038c0e7090",
+        "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+        "tonase": 1150.0,
+        "ekor": 950,
+        "average": 1.2105263157894737,
+        "created_at": "2025-11-29T08:35:26.913443+00:00"
+      }
+    },
+    {
+      "test": "Average Calculation 2",
+      "success": true,
+      "message": "Expected: 1.2105, Got: 1.2105",
+      "response_data": null
+    },
+    {
+      "test": "Create Data Truk 3",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "id": "fb09684b-98bb-4b98-99c9-909dce5ac831",
+        "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+        "tonase": 1300.2,
+        "ekor": 1100,
+        "average": 1.182,
+        "created_at": "2025-11-29T08:35:26.967174+00:00"
+      }
+    },
+    {
+      "test": "Average Calculation 3",
+      "success": true,
+      "message": "Expected: 1.1820, Got: 1.1820",
+      "response_data": null
+    },
+    {
+      "test": "Get Data Truk by Periode",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": [
+        {
+          "id": "7a6cab5c-f773-44e6-801a-e8fc9a273b44",
+          "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+          "tonase": 1200.5,
+          "ekor": 1000,
+          "average": 1.2005,
+          "created_at": "2025-11-29T08:35:26.865746+00:00"
+        },
+        {
+          "id": "46731610-6354-4a22-bf9c-0f038c0e7090",
+          "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+          "tonase": 1150.0,
+          "ekor": 950,
+          "average": 1.2105263157894737,
+          "created_at": "2025-11-29T08:35:26.913443+00:00"
+        },
+        {
+          "id": "fb09684b-98bb-4b98-99c9-909dce5ac831",
+          "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+          "tonase": 1300.2,
+          "ekor": 1100,
+          "average": 1.182,
+          "created_at": "2025-11-29T08:35:26.967174+00:00"
+        }
+      ]
+    },
+    {
+      "test": "Create Biaya Entry",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "id": "2b0840e2-000e-4e2d-8d2a-8169d3b92469",
+        "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+        "kontrak_item_id": "2c44b683-228f-4d36-9986-f2c7ba126c85",
+        "item_name": "DOC Test",
+        "jumlah": 1000.0,
+        "harga_kontrak": 5000.0,
+        "unit": "Ekor",
+        "sub_total": 5000000.0,
+        "created_at": "2025-11-29T08:35:27.072202+00:00"
+      }
+    },
+    {
+      "test": "Get Biaya by Periode",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": [
+        {
+          "id": "2b0840e2-000e-4e2d-8d2a-8169d3b92469",
+          "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+          "kontrak_item_id": "2c44b683-228f-4d36-9986-f2c7ba126c85",
+          "item_name": "DOC Test",
+          "jumlah": 1000.0,
+          "harga_kontrak": 5000.0,
+          "unit": "Ekor",
+          "sub_total": 5000000.0,
+          "created_at": "2025-11-29T08:35:27.072202+00:00"
+        }
+      ]
+    },
+    {
+      "test": "Create Bonus Entry",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "id": "9d4209c6-ffd7-48a4-b021-c924b039079f",
+        "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+        "item_name": "Bonus FCR Test",
+        "nilai": 500000.0,
+        "created_at": "2025-11-29T08:35:27.197562+00:00"
+      }
+    },
+    {
+      "test": "Get Bonus by Periode",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": [
+        {
+          "id": "9d4209c6-ffd7-48a4-b021-c924b039079f",
+          "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+          "item_name": "Bonus FCR Test",
+          "nilai": 500000.0,
+          "created_at": "2025-11-29T08:35:27.197562+00:00"
+        }
+      ]
+    },
+    {
+      "test": "Get RHUP Report",
+      "success": true,
+      "message": "Status: 200 (expected 200)",
+      "response_data": {
+        "periode": {
+          "id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+          "nama_periode": "Test Periode 083526",
+          "tanggal_mulai": "2025-01-01",
+          "tanggal_selesai": "2025-03-31",
+          "status": "aktif",
+          "created_at": "2025-11-29T08:35:26.703929+00:00"
+        },
+        "biaya": {
+          "items": [
+            {
+              "id": "2b0840e2-000e-4e2d-8d2a-8169d3b92469",
+              "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+              "kontrak_item_id": "2c44b683-228f-4d36-9986-f2c7ba126c85",
+              "item_name": "DOC Test",
+              "jumlah": 1000.0,
+              "harga_kontrak": 5000.0,
+              "unit": "Ekor",
+              "sub_total": 5000000.0,
+              "created_at": "2025-11-29T08:35:27.072202+00:00"
+            }
+          ],
+          "total_tonase": 0,
+          "total": 5000000.0
+        },
+        "pendapatan": {
+          "ranges": [
+            {
+              "range": "1.0 - 1.09",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            },
+            {
+              "range": "1.1 - 1.19",
+              "tonase": 1300.2,
+              "harga_kontrak": 20000.0,
+              "sub_total": 26004000.0
+            },
+            {
+              "range": "1.2 - 1.29",
+              "tonase": 2350.5,
+              "harga_kontrak": 20000,
+              "sub_total": 47010000.0
+            },
+            {
+              "range": "1.3 - 1.39",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            },
+            {
+              "range": "1.4 - 1.49",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            },
+            {
+              "range": "1.5 - 1.59",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            },
+            {
+              "range": "1.6 - 1.69",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            },
+            {
+              "range": "1.7 - 1.79",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            },
+            {
+              "range": "1.8 - 1.89",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            },
+            {
+              "range": "1.9 - 1.99",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            },
+            {
+              "range": "2.0 - 2.09",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            },
+            {
+              "range": "2.1 - 2.19",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            },
+            {
+              "range": "2.2 - 2.29",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            },
+            {
+              "range": "2.3+",
+              "tonase": 0.0,
+              "harga_kontrak": 20000,
+              "sub_total": 0.0
+            }
+          ],
+          "total_tonase": 3650.7,
+          "total": 73014000.0
+        },
+        "bonus": {
+          "items": [
+            {
+              "id": "9d4209c6-ffd7-48a4-b021-c924b039079f",
+              "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+              "item_name": "Bonus FCR Test",
+              "nilai": 500000.0,
+              "created_at": "2025-11-29T08:35:27.197562+00:00"
+            }
+          ],
+          "total": 500000.0
+        },
+        "data_truk": [
+          {
+            "id": "7a6cab5c-f773-44e6-801a-e8fc9a273b44",
+            "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+            "tonase": 1200.5,
+            "ekor": 1000,
+            "average": 1.2005,
+            "created_at": "2025-11-29T08:35:26.865746+00:00"
+          },
+          {
+            "id": "46731610-6354-4a22-bf9c-0f038c0e7090",
+            "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+            "tonase": 1150.0,
+            "ekor": 950,
+            "average": 1.2105263157894737,
+            "created_at": "2025-11-29T08:35:26.913443+00:00"
+          },
+          {
+            "id": "fb09684b-98bb-4b98-99c9-909dce5ac831",
+            "periode_id": "2ec01438-18d5-4782-956c-a6601d7c15f4",
+            "tonase": 1300.2,
+            "ekor": 1100,
+            "average": 1.182,
+            "created_at": "2025-11-29T08:35:26.967174+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "test": "RHUP Section: periode",
+      "success": true,
+      "message": "Section found",
+      "response_data": null
+    },
+    {
+      "test": "RHUP Section: biaya",
+      "success": true,
+      "message": "Section found",
+      "response_data": null
+    },
+    {
+      "test": "RHUP Section: pendapatan",
+      "success": true,
+      "message": "Section found",
+      "response_data": null
+    },
+    {
+      "test": "RHUP Section: bonus",
+      "success": true,
+      "message": "Section found",
+      "response_data": null
+    },
+    {
+      "test": "RHUP Section: data_truk",
+      "success": true,
+      "message": "Section found",
+      "response_data": null
+    },
+    {
+      "test": "Pendapatan Range Distribution",
+      "success": true,
+      "message": "Found 2 ranges with tonase > 0",
+      "response_data": null
+    },
+    {
+      "test": "PDF Export",
+      "success": true,
+      "message": "Status: 200, Content-Type: application/pdf",
+      "response_data": null
+    }
+  ]
+}
